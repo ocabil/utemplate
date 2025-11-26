@@ -1,0 +1,21 @@
+{
+  "urls": [
+    [
+      "utemplate/__init__.py",
+      "utemplate/__init__.py"
+    ],
+    [
+      "utemplate/compiled.py",
+      "utemplate/compiled.py"
+    ],
+    [
+      "utemplate/recompile.py",
+      "utemplate/recompile.py"
+    ],
+    [
+      "utemplate/source.py",
+      "utemplate/source.py"
+    ]
+  ],
+  "version": "1.0.0"
+}
